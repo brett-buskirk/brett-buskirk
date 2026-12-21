@@ -4,7 +4,7 @@
 
 Self-taught, 6+ years running production systems on AWS, GCP and DigitalOcean. I came up through the app layer (MERN), moved into platform and DevOps, and now work where the two meet. Independent through Brett Buskirk LLC, available for contract work → **[brett-buskirk.dev](https://brett-buskirk.dev)**
 
-🎓 **Claude Certified Architect – Foundations** (Anthropic, 2026)
+🎓 [Claude Certified Architect – Foundations](https://www.credly.com/badges/29822aac-f02a-469f-9cb8-e52c08c1ee7c) (Anthropic, 2026)
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
